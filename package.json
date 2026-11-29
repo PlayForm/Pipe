@@ -1,6 +1,6 @@
 {
 	"name": "@playform/pipe",
-	"version": "0.1.6",
+	"version": "0.1.7",
 	"private": false,
 	"description": "Pipe 🧪",
 	"keywords": [
@@ -37,7 +37,7 @@
 		"fast-glob": "3.3.3"
 	},
 	"devDependencies": {
-		"@playform/build": "0.3.5"
+		"@playform/build": "0.3.6"
 	},
 	"publishConfig": {
 		"access": "public",

@@ -1,3 +1,13 @@
+## 0.1.7
+
+### Change
+
+- Bump `@playform/build` from `0.3.5` to `0.3.6`.
+- Use relative import paths, so the package resolves its own modules the same
+  way whether it is linked from a workspace or installed from the registry.
+- `Merge` types now reference `deepmerge-ts` 8's `DeepMergeBuiltInMetaData`
+  instead of a hand-written `{ key, parents }` shape.
+
 ## 0.1.6
 
 ### Change
