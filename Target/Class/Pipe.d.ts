@@ -32,7 +32,4 @@ export declare const Merge: <Ts extends ReadonlyArray<unknown>>(...objects: Ts) 
     DeepMergeMapsURI: "DeepMergeMapsDefaultURI";
     DeepMergeOthersURI: "DeepMergeLeafURI";
     DeepMergeFilterValuesURI: "DeepMergeFilterValuesDefaultURI";
-}>, Readonly<{
-    key: PropertyKey;
-    parents: ReadonlyArray<Readonly<Record<PropertyKey, unknown>>>;
-}>>;
+}>, import("deepmerge-ts").DeepMergeBuiltInMetaData>;
