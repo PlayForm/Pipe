@@ -33,7 +33,7 @@
 	},
 	"dependencies": {
 		"@types/node": "26.6.12",
-		"deepmerge-ts": "8.0.3",
+		"deepmerge-ts": "9.0.0",
 		"fast-glob": "3.3.3"
 	},
 	"devDependencies": {
